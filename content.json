@@ -53,6 +53,15 @@
     "uploadsPlaylistId": "UU79DLlhQPRnG62JaTDcazPQ",
     "items": [
       {
+        "id": "MikcK1Qf6HU",
+        "label": "YouTube",
+        "title": "talk to me doja #valorant #valorantclips #qghn #viral",
+        "meta": "YouTube · vừa đăng",
+        "url": "https://www.youtube.com/watch?v=MikcK1Qf6HU",
+        "thumbnail": "https://i.ytimg.com/vi/MikcK1Qf6HU/maxresdefault.jpg",
+        "publishedAt": "2026-12-04T02:07:51Z"
+      },
+      {
         "id": "WV_GWyJgSkk",
         "label": "YouTube",
         "title": "valo with my fr🥲 #qghn #funny #valorant #fyp #viral",
@@ -69,18 +78,9 @@
         "url": "https://www.youtube.com/watch?v=5BF9RGqe_K0",
         "thumbnail": "https://i.ytimg.com/vi/5BF9RGqe_K0/hqdefault.jpg",
         "publishedAt": "2026-07-07T17:18:24Z"
-      },
-      {
-        "id": "grmxRJrRQyc",
-        "label": "YouTube",
-        "title": "Tôi đi GameVerse2026=))))))",
-        "meta": "YouTube · 27/5/2026",
-        "url": "https://www.youtube.com/watch?v=grmxRJrRQyc",
-        "thumbnail": "https://i.ytimg.com/vi/grmxRJrRQyc/maxresdefault.jpg",
-        "publishedAt": "2026-05-27T05:15:16Z"
       }
     ],
-    "updatedAt": "2026-11-23T06:56:33.699Z"
+    "updatedAt": "2026-12-04T02:08:38.108Z"
   },
   "tiktok": {
     "enabled": true,
@@ -134,5 +134,5 @@
     "primary": "#e10600",
     "accent": "#ff2a1a"
   },
-  "updatedAt": "2026-11-23T06:56:33.699Z"
+  "updatedAt": "2026-12-04T02:08:38.108Z"
 }

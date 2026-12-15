@@ -56,7 +56,7 @@
         "id": "upaPyHEVdXk",
         "label": "YouTube",
         "title": "#valorant #qghn #viral #valorantclips #valorantgaming @valorant",
-        "meta": "YouTube · 38 phút trước",
+        "meta": "YouTube · 40 phút trước",
         "url": "https://www.youtube.com/watch?v=upaPyHEVdXk",
         "thumbnail": "https://i.ytimg.com/vi/upaPyHEVdXk/maxresdefault.jpg",
         "publishedAt": "2026-12-15T10:21:40Z"
@@ -80,7 +80,7 @@
         "publishedAt": "2026-10-14T15:27:20Z"
       }
     ],
-    "updatedAt": "2026-12-15T11:00:07.110Z"
+    "updatedAt": "2026-12-15T11:02:07.255Z"
   },
   "tiktok": {
     "enabled": true,
@@ -134,5 +134,5 @@
     "primary": "#e10600",
     "accent": "#ff2a1a"
   },
-  "updatedAt": "2026-12-15T11:00:07.110Z"
+  "updatedAt": "2026-12-15T11:02:07.255Z"
 }

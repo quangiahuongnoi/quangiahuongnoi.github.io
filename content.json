@@ -53,6 +53,15 @@
     "uploadsPlaylistId": "UU79DLlhQPRnG62JaTDcazPQ",
     "items": [
       {
+        "id": "upaPyHEVdXk",
+        "label": "YouTube",
+        "title": "#valorant #qghn #viral #valorantclips #valorantgaming @valorant",
+        "meta": "YouTube · vừa đăng",
+        "url": "https://www.youtube.com/watch?v=upaPyHEVdXk",
+        "thumbnail": "https://i.ytimg.com/vi/upaPyHEVdXk/maxresdefault.jpg",
+        "publishedAt": "2026-12-15T10:21:40Z"
+      },
+      {
         "id": "MikcK1Qf6HU",
         "label": "YouTube",
         "title": "talk to me doja #valorant #valorantclips #qghn #viral",
@@ -69,18 +78,9 @@
         "url": "https://www.youtube.com/watch?v=WV_GWyJgSkk",
         "thumbnail": "https://i.ytimg.com/vi/WV_GWyJgSkk/maxresdefault.jpg",
         "publishedAt": "2026-10-14T15:27:20Z"
-      },
-      {
-        "id": "5BF9RGqe_K0",
-        "label": "YouTube",
-        "title": "6.7 và Qiqi =))))))",
-        "meta": "YouTube · 7/7/2026",
-        "url": "https://www.youtube.com/watch?v=5BF9RGqe_K0",
-        "thumbnail": "https://i.ytimg.com/vi/5BF9RGqe_K0/hqdefault.jpg",
-        "publishedAt": "2026-07-07T17:18:24Z"
       }
     ],
-    "updatedAt": "2026-12-11T02:08:02.660Z"
+    "updatedAt": "2026-12-15T10:22:07.074Z"
   },
   "tiktok": {
     "enabled": true,
@@ -134,5 +134,5 @@
     "primary": "#e10600",
     "accent": "#ff2a1a"
   },
-  "updatedAt": "2026-12-11T02:08:02.660Z"
+  "updatedAt": "2026-12-15T10:22:07.074Z"
 }

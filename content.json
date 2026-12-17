@@ -53,6 +53,15 @@
     "uploadsPlaylistId": "UU79DLlhQPRnG62JaTDcazPQ",
     "items": [
       {
+        "id": "TCOCcAESsbQ",
+        "label": "YouTube",
+        "title": "#valorant #qghn #valorantclips #gaming #valorantgaming @valorant",
+        "meta": "YouTube · vừa đăng",
+        "url": "https://www.youtube.com/watch?v=TCOCcAESsbQ",
+        "thumbnail": "https://i.ytimg.com/vi/TCOCcAESsbQ/hqdefault.jpg",
+        "publishedAt": "2026-12-17T07:13:53Z"
+      },
+      {
         "id": "upaPyHEVdXk",
         "label": "YouTube",
         "title": "#valorant #qghn #viral #valorantclips #valorantgaming @valorant",
@@ -69,18 +78,9 @@
         "url": "https://www.youtube.com/watch?v=MikcK1Qf6HU",
         "thumbnail": "https://i.ytimg.com/vi/MikcK1Qf6HU/maxresdefault.jpg",
         "publishedAt": "2026-12-04T02:07:51Z"
-      },
-      {
-        "id": "WV_GWyJgSkk",
-        "label": "YouTube",
-        "title": "valo with my fr🥲 #qghn #funny #valorant #fyp #viral",
-        "meta": "YouTube · 14/10/2026",
-        "url": "https://www.youtube.com/watch?v=WV_GWyJgSkk",
-        "thumbnail": "https://i.ytimg.com/vi/WV_GWyJgSkk/maxresdefault.jpg",
-        "publishedAt": "2026-10-14T15:27:20Z"
       }
     ],
-    "updatedAt": "2026-12-16T10:22:25.926Z"
+    "updatedAt": "2026-12-17T07:14:25.646Z"
   },
   "tiktok": {
     "enabled": true,
@@ -134,5 +134,5 @@
     "primary": "#e10600",
     "accent": "#ff2a1a"
   },
-  "updatedAt": "2026-12-16T10:22:25.926Z"
+  "updatedAt": "2026-12-17T07:14:25.646Z"
 }

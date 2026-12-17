@@ -56,9 +56,9 @@
         "id": "TCOCcAESsbQ",
         "label": "YouTube",
         "title": "#valorant #qghn #valorantclips #gaming #valorantgaming @valorant",
-        "meta": "YouTube · vừa đăng",
+        "meta": "YouTube · 2 phút trước",
         "url": "https://www.youtube.com/watch?v=TCOCcAESsbQ",
-        "thumbnail": "https://i.ytimg.com/vi/TCOCcAESsbQ/hqdefault.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/TCOCcAESsbQ/maxresdefault.jpg",
         "publishedAt": "2026-12-17T07:13:53Z"
       },
       {
@@ -80,7 +80,7 @@
         "publishedAt": "2026-12-04T02:07:51Z"
       }
     ],
-    "updatedAt": "2026-12-17T07:14:25.646Z"
+    "updatedAt": "2026-12-17T07:16:25.615Z"
   },
   "tiktok": {
     "enabled": true,
@@ -134,5 +134,5 @@
     "primary": "#e10600",
     "accent": "#ff2a1a"
   },
-  "updatedAt": "2026-12-17T07:14:25.646Z"
+  "updatedAt": "2026-12-17T07:16:25.615Z"
 }
